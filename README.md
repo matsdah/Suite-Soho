@@ -31,7 +31,9 @@ Con eso, cada cambio que se sube a `main` se publica solo en uno o dos minutos. 
 
 ## Pendientes
 
-- La web está publicada en https://suite-soho-web.mandrioli.workers.dev. Cuando haya dominio propio, reemplazar esa dirección en `og:url`, `og:image`, `canonical` y en `image` y `url` del bloque `application/ld+json`.
+- La web está publicada en https://suitesoho.com (también responde en https://suite-soho-web.mandrioli.workers.dev).
+- Textos en inglés: están en el objeto `T.en` del script al final de `index.html`. Cada texto traducible lleva un atributo `data-i18n` con su clave; si cambiás un texto en castellano, actualizá también su versión en inglés.
+- Fotos de la galería en pantalla completa: lista `PHOTOS` del mismo script.
 - Reemplazar las fotos por los originales en alta resolución (las actuales salen de las publicaciones, de unos 1150 px).
 - Reemplazar el logo por el archivo original (SVG o PNG sin fondo).
 - Las cifras de reseñas (9,9 con 101 comentarios en Booking, 5,0 con 16 reseñas en Airbnb, 117 estadías con reseña, 13 países) son del 20/11/2026 y conviene actualizarlas cada tanto.
