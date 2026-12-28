@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suite Soho – Departamento temporario en Palermo, Buenos Aires</title>
-<meta name="description" content="Departamento para dos en Palermo, Buenos Aires: 50 m², balcón con vista a los árboles, cochera incluida y pileta de verano. 9,9 en Booking y 5,0 en Airbnb.">
-<meta name="theme-color" content="#191917">
+<meta name="description" content="Alquilamos un departamento para dos en Palermo, Buenos Aires, desde USD 95 la noche. 50 m² con balcón, cochera incluida y pileta en verano.">
+<meta name="theme-color" content="#00535F">
 <link rel="canonical" href="https://suitesoho.com/">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
@@ -15,7 +15,7 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Suite Soho">
 <meta property="og:title" content="Suite Soho – Departamento temporario en Palermo">
-<meta property="og:description" content="Departamento para dos en Palermo, Buenos Aires: 50 m², balcón con vista a los árboles, cochera incluida y pileta de verano. 9,9 en Booking y 5,0 en Airbnb.">
+<meta property="og:description" content="Alquilamos un departamento para dos en Palermo, Buenos Aires, desde USD 95 la noche. 50 m² con balcón, cochera incluida y pileta en verano.">
 <meta property="og:url" content="https://suitesoho.com/">
 <meta property="og:image" content="https://suitesoho.com/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -35,417 +35,264 @@
   "geo": {"@type": "GeoCoordinates", "latitude": -34.5943429, "longitude": -58.4218226},
   "checkinTime": "13:00",
   "checkoutTime": "10:00",
+  "priceRange": "Desde USD 95 la noche",
   "petsAllowed": false,
   "sameAs": ["https://www.booking.com/hotel/ar/suite-soho-4150.es-ar.html", "https://www.airbnb.com.ar/rooms/1461741255495449548"]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Sofia+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Sansita:wght@700;800&amp;display=swap" rel="stylesheet">
 <style>
 /*
-  VOICE: hotel boutique de noche, sereno y cálido.
-  IDEA: el lobby de un hotel chico: luz baja, dorado del escudo, filetes finos.
-  PICTURE: la foto del living a pantalla completa, con la consulta de fechas encima.
-  COLOUR/TYPE: tinta #191917 y #22221F, crema #F3EFE6, dorado #CDA047 / #E3C27A. Cinzel, Cormorant, Sofia Sans.
-  LAYOUT: portada a sangre, bandas alternadas, contenido hasta 1240px, todo apila bajo 760px.
+  COLOR: turquesa de la pileta y del cuadro del dormitorio, sobre blanco. El dorado del escudo queda solo para el botón principal.
+  LETRA: Sansita (títulos) y Archivo (texto), las dos de Omnibus-Type, Buenos Aires. Sin itálicas.
+  UNA SOLA ACCIÓN: preguntar por fechas en WhatsApp.
 */
-:root{--ink:#191917;--panel:#22221F;--text:#F3EFE6;--muted:#C9C1B0;--soft:#E9E3D6;--gold:#CDA047;--gold2:#E3C27A;--line:rgba(227,194,122,.25)}
+:root{--pileta:#00535F;--hondo:#003A43;--agua:#D5F0F2;--ink:#06282D;--muted:#48666B;--gold:#F5B82E;--line:#B9D9DC;--pad:max(5vw,20px,calc((100vw - 1240px)/2));--focus:var(--pileta)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
+html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--ink);color:var(--text);font:17px/1.6 'Sofia Sans',system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.55 Archivo,system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%}
-a{color:var(--gold2)}a:hover{color:#F1D9A3}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,20px)}
-.band{padding-block:clamp(64px,8vw,104px)}
-.alt{background:var(--panel);border-block:1px solid rgba(227,194,122,.14)}
-.serif{font-family:'Cinzel','Times New Roman',serif;font-weight:500}
-.italic{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500}
-h2{margin:0;font-family:'Cinzel','Times New Roman',serif;font-weight:500;font-size:clamp(30px,3.4vw,44px);line-height:1.12;text-wrap:balance}
-h3{margin:0;font-size:19px;font-weight:700}
-p{margin:0}
-.muted{color:var(--muted)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:17px}
-.btn-gold{background:var(--gold);color:var(--ink)}.btn-gold:hover{background:var(--gold2);color:var(--ink)}
-.btn-line{border:1px solid rgba(243,239,230,.45);color:var(--text);background:transparent}.btn-line:hover{border-color:var(--gold2);color:var(--gold2)}
-.btn-goldline{border:1px solid var(--gold);color:var(--gold2);background:transparent}
-.list{margin:0;padding:0;list-style:none}
-.list li{padding:12px 0;border-bottom:1px solid var(--line)}
-.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+h1,h2,h3,p,ul,dl,dd,blockquote,figure{margin:0;padding:0}
+h1,h2,.quote,.price b{font-family:Sansita,'Trebuchet MS',sans-serif}
+h1{font-weight:800;font-size:clamp(48px,6.1vw,100px);line-height:.96;letter-spacing:-.015em}
+h2{font-weight:800;font-size:clamp(36px,4.6vw,64px);line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.sec{padding:clamp(64px,8vw,112px) var(--pad)}
+.teal{background:var(--pileta);color:#fff;--focus:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:72px;padding:14px 34px;border:0;border-radius:14px;background:var(--gold);color:var(--ink);font:700 clamp(19px,1.6vw,22px)/1.2 Archivo,system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.btn:hover{background:#FFCB52}
+.price{font-size:20px;line-height:1.3}
+.price b{font-weight:800;font-size:clamp(38px,3.4vw,52px);line-height:1;margin-inline:.12em;white-space:nowrap}
 
 /* Encabezado */
-.top{position:absolute;inset:0 0 auto 0;z-index:5}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:20px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;font-family:'Cinzel',serif;font-weight:600;font-size:21px;letter-spacing:.06em}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px 28px;flex-wrap:wrap;padding:16px var(--pad);box-shadow:0 1px var(--pileta)}
+.brand{display:flex;align-items:center;gap:12px;font:700 24px/1 Sansita,sans-serif;text-decoration:none}
 .brand img{height:44px;width:auto}
-.nav{display:flex;align-items:center;gap:26px;flex-wrap:wrap;font-size:15px}
-.nav a.link{color:var(--soft);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.nav a.link:hover{color:var(--gold2)}
-.lang{display:flex;gap:2px;border:1px solid rgba(227,194,122,.5);border-radius:999px;padding:3px}
-.lang button{background:transparent;border:0;color:var(--gold2);font:600 13px 'Sofia Sans',sans-serif;padding:7px 12px;border-radius:999px;cursor:pointer;min-height:34px}
-.lang button[aria-pressed="true"]{background:var(--gold);color:var(--ink)}
+.top nav{display:flex;gap:30px;margin-left:auto}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+.lang{min-height:44px;padding:0 0 0 28px;border:0;border-left:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:500 16px Archivo,sans-serif;cursor:pointer}
+.lang:hover{text-decoration:underline}
 
 /* Portada */
-.hero{position:relative;min-height:max(760px,100svh);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,16,.82) 0%,rgba(18,18,16,.38) 34%,rgba(18,18,16,.5) 62%,rgba(18,18,16,.94) 100%)}
-.hero-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px;padding:150px 20px 0}
-.hero h1{margin:0;font-family:'Cinzel',serif;font-weight:500;font-size:clamp(40px,6vw,72px);line-height:1.05;max-width:16ch;text-wrap:balance}
-.hero .kicker{font-size:clamp(20px,2vw,25px);color:var(--gold2)}
-.hero .sub{max-width:52ch;font-size:clamp(17px,1.5vw,19px);color:var(--soft)}
-.ask{position:relative;z-index:2;width:min(1080px,calc(100% - 40px));margin:44px auto 56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:1px;background:rgba(227,194,122,.35);border:1px solid rgba(227,194,122,.45);border-radius:8px;overflow:hidden}
-.ask label{display:flex;flex-direction:column;gap:4px;padding:14px 20px;background:rgba(25,25,23,.86);text-align:left}
-.ask label span{font-size:13px;color:var(--muted)}
-.ask input,.ask select{background:transparent;border:0;color:var(--text);font:500 17px 'Sofia Sans',sans-serif;padding:2px 0;color-scheme:dark;width:100%}
-.ask select option{background:var(--ink)}
-.ask .btn{border-radius:0;min-height:72px;padding:0 28px}
-.ask-msg{position:relative;z-index:2;margin:-40px auto 40px;color:#F1B8A0;font-size:15px;min-height:1.6em;text-align:center}
-
-/* Cifras */
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.stats>div{padding:8px 24px;text-align:center;border-right:1px solid var(--line)}
-.stats>div:last-child{border-right:0}
-.stats .n{font-family:'Cinzel',serif;font-size:clamp(40px,4.6vw,58px);line-height:1;color:var(--gold2)}
-.stats p:last-child{margin-top:10px;color:var(--muted)}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);min-height:min(calc(100svh - 76px),860px)}
+.hero-text{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:26px;padding:32px clamp(28px,4vw,64px) 56px var(--pad)}
+.hero-text>p{max-width:40ch}
+.hero-photo{position:relative}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% 50%}
+.small{font-size:16px;line-height:1.45}
 
 /* Departamento */
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:40px}
-.specs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-block:1px solid var(--line);margin:0 0 40px}
-.specs div{padding:18px 12px 18px 0}
-.specs dt{font-size:14px;color:var(--muted)}
-.specs dd{margin:2px 0 0;font-size:20px;font-weight:600}
-.mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:280px 280px;gap:12px}
-.mosaic button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:4px;overflow:hidden;position:relative}
-.mosaic button img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
-.mosaic button:hover img{transform:scale(1.03)}
-@media (prefers-reduced-motion:reduce){.mosaic button img{transition:none}}
-.mosaic .tall,.mosaic .tall2{grid-row:span 2}
-.cap{position:absolute;left:12px;bottom:12px;background:rgba(25,25,23,.78);color:var(--text);font-size:14px;padding:6px 12px;border-radius:999px}
+.photos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px;margin:clamp(32px,4vw,56px) 0}
+.photos button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
+.photos img{width:100%;height:100%;object-fit:cover}
+.photos .right{display:grid;grid-template-rows:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
+.photos .low{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
+.photos .all{display:flex;align-items:flex-end;padding:22px;background:var(--pileta);color:#fff;font:700 clamp(24px,2.3vw,34px)/1.05 Sansita,sans-serif;text-align:left;cursor:pointer}
+.photos .all:hover{background:var(--hondo)}
+.incl{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px}
+.incl h3{font:700 28px/1.1 Sansita,sans-serif}
+.incl ul{columns:2;column-gap:40px;list-style:none}
+.incl li{break-inside:avoid;padding-bottom:10px}
 
-/* Incluye / edificio */
-.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px}
-.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
-.pics2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.pics2 img{width:100%;height:clamp(220px,24vw,340px);object-fit:cover;border-radius:4px}
-.pics2 .wide{grid-column:1 / -1;height:clamp(240px,28vw,400px)}
+/* Edificio */
+.pool{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--agua)}
+.pool img{width:100%;height:100%;max-height:560px;object-fit:cover}
+.pool div{display:flex;flex-direction:column;justify-content:center;gap:18px;padding:48px var(--pad) 48px clamp(28px,4vw,64px)}
 
 /* Ubicación */
-.dist{margin:0;border-top:1px solid var(--line)}
-.dist div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
-.dist dd{margin:0;font-weight:700;white-space:nowrap}
-.map{position:relative;aspect-ratio:4/3;border-radius:4px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.15) contrast(1.02)}
+.place{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(32px,5vw,72px);align-items:center}
+.dist{margin:28px 0}
+.dist div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.dist dd{font-weight:700;white-space:nowrap}
+.map{width:100%;aspect-ratio:4/3;border:0;background:var(--agua)}
 
 /* Reseñas */
-.feature{max-width:900px;margin:0 auto 56px;text-align:center;display:flex;flex-direction:column;gap:18px;align-items:center}
-.feature p.q{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(26px,3vw,36px);line-height:1.3}
-.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px}
-.revs blockquote{margin:0;padding:26px;border:1px solid var(--line);border-radius:6px;background:rgba(25,25,23,.5);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
-.revs blockquote p{font-size:17px;line-height:1.55;color:var(--soft)}
-.revs footer{font-size:14px;color:var(--muted)}
-.revs strong{display:block;color:var(--text);font-weight:600}
-.counts{display:flex;gap:16px 40px;flex-wrap:wrap;justify-content:center;margin-top:36px;color:var(--muted)}
-.counts b{font-family:'Cinzel',serif;font-weight:500;font-size:30px;color:var(--gold2);margin-right:10px}
-
-/* Anfitriona */
-.host{display:grid;grid-template-columns:auto minmax(0,1fr);gap:40px 56px;align-items:start}
-.host img{width:clamp(140px,16vw,200px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
-.host-text{display:flex;flex-direction:column;gap:14px;max-width:62ch;font-size:clamp(18px,1.5vw,20px);color:var(--soft)}
-.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-.facts span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;color:var(--soft)}
+.quote{font-weight:700;font-size:clamp(38px,5.6vw,84px);line-height:1.02;letter-spacing:-.01em;max-width:17ch}
+.by{margin-top:20px}
+.more{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px clamp(32px,8vw,120px);align-items:end;margin:clamp(48px,6vw,80px) 0}
+.more p:first-child{font-size:clamp(21px,1.9vw,27px);line-height:1.4}
+.more blockquote+blockquote p:first-child{font-size:18px}
+.more .by{margin-top:10px}
+.scores{display:flex;flex-wrap:wrap;gap:8px 32px;font-weight:600}
 
 /* Reservar */
-.cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:center}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 48px;margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.book{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px clamp(32px,5vw,72px);align-items:start}
+.host{display:flex;flex-direction:column;gap:22px}
+.host img{width:148px;height:148px;border-radius:50%;object-fit:cover}
+.ask{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ask label{font-weight:600;font-size:16px}
+.ask .wide,.ask .btn,.ask p{grid-column:1/-1}
+.ask input,.ask select{display:block;width:100%;min-height:56px;margin-top:6px;padding:0 14px;border:2px solid var(--pileta);border-radius:8px;background:#fff;color:var(--ink);font:500 18px Archivo,sans-serif}
+.err{color:#B3172F;font-weight:600}
+.err:empty{display:none}
+.rules{margin-top:28px;color:var(--muted)}
 
 /* Pie */
-.foot{border-top:1px solid var(--line);padding-block:48px}
-.foot .wrap{display:flex;justify-content:space-between;gap:28px 48px;flex-wrap:wrap;font-size:15px;color:var(--muted)}
-.foot img{width:160px;height:auto;margin-bottom:12px}
-
-/* WhatsApp flotante */
-.wa{position:fixed;right:20px;bottom:20px;z-index:40;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.4)}
-.wa:hover{background:var(--gold2);color:var(--ink)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 48px;padding:40px var(--pad);background:var(--hondo);color:#fff;font-size:16px;--focus:#fff}
+.foot div{display:flex;flex-wrap:wrap;gap:6px 24px}
+.foot div:first-child{flex-direction:column}
 
 /* Galería */
-dialog.lb{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(14,14,12,.97);color:var(--text)}
-dialog.lb::backdrop{background:rgba(14,14,12,.9)}
-.lb-in{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:64px 72px 28px}
-.lb-in img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain;border-radius:2px}
-.lb-cap{color:var(--muted);font-size:15px;text-align:center}
-.lb-btn{position:absolute;background:rgba(243,239,230,.08);border:1px solid rgba(243,239,230,.25);color:var(--text);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
-.lb-btn:hover{border-color:var(--gold2);color:var(--gold2)}
+dialog.lb{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--hondo);color:#fff;--focus:#fff}
+.lb-in{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:72px 80px 28px}
+.lb-in img{max-width:100%;max-height:calc(100vh - 150px);object-fit:contain}
+.lb-cap{text-align:center}
+.lb-btn{position:absolute;width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.lb-btn:hover{background:var(--agua)}
 .lb-prev{left:16px;top:50%;transform:translateY(-50%)}.lb-next{right:16px;top:50%;transform:translateY(-50%)}.lb-close{right:16px;top:16px}
 
-@media (max-width:980px){
-  .specs{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .cols3,.rules{grid-template-columns:1fr 1fr}
+@media (min-width:1400px){
+  .hero{grid-template-columns:calc(var(--pad) + 700px) minmax(0,1fr)}
+  .hero-text{padding-right:40px}
 }
-@media (max-width:760px){
-  .nav a.link{display:none}
-  .ask{grid-template-columns:1fr 1fr}
-  .ask label:nth-child(3){grid-column:1 / -1}
-  .ask .btn{grid-column:1 / -1;min-height:58px}
-  .stats{grid-template-columns:1fr}
-  .stats>div{border-right:0;border-bottom:1px solid var(--line);padding:20px 0}
-  .stats>div:last-child{border-bottom:0}
-  .intro,.split,.cta,.host{grid-template-columns:1fr}
-  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:240px 180px 180px}
-  .mosaic .tall{grid-row:auto;grid-column:1 / -1}
-  .cols3,.rules{grid-template-columns:1fr}
-  .lb-in{padding:64px 12px 24px}
+@media (max-width:820px){
+  h1{font-size:clamp(38px,12.6vw,72px)}
+  .hero,.pool,.place,.book,.incl,.more,.photos{grid-template-columns:minmax(0,1fr)}
+  .top nav{order:3;width:100%;margin:0;justify-content:space-between;gap:16px}
+  .lang{border:0;padding:0}
+  .hero{min-height:0}
+  .hero-text{gap:20px;padding:20px var(--pad) 36px}
+  .hero-text .btn{width:100%}
+  .hero-photo{aspect-ratio:1/1}
+  .photos>button{aspect-ratio:4/5}
+  .photos .right{grid-template-rows:auto auto}
+  .pool div{padding:36px var(--pad) 48px}
+  .lb-in{padding:72px 12px 84px}
   .lb-prev,.lb-next{top:auto;bottom:18px;transform:none}
-  .wa span{display:none}.wa{padding:0 17px}
 }
+@media (max-width:460px){.incl ul{columns:1}}
 </style>
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#inicio"><img src="img/escudo.png" alt=""><span>Suite Soho</span></a>
-    <nav class="nav" aria-label="Secciones">
-      <a class="link" href="#depto" data-i18n="nav_depto">El depto</a>
-      <a class="link" href="#galeria" data-i18n="nav_galeria">Galería</a>
-      <a class="link" href="#ubicacion" data-i18n="nav_ubicacion">Ubicación</a>
-      <a class="link" href="#resenas" data-i18n="nav_resenas">Reseñas</a>
-      <div class="lang" role="group" aria-label="Idioma / Language">
-        <button type="button" data-lang="es" aria-pressed="true">ES</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      </div>
-    </nav>
-  </div>
+<header class="top teal">
+  <a class="brand" href="#inicio"><img src="img/escudo.png" alt=""><span>Suite Soho</span></a>
+  <nav aria-label="Secciones">
+    <a href="#depto" data-i18n="nav_depto">El depto</a>
+    <a href="#ubicacion" data-i18n="nav_ubicacion">Ubicación</a>
+    <a href="#resenas" data-i18n="nav_resenas">Reseñas</a>
+  </nav>
+  <button type="button" class="lang" id="lang" lang="en">English</button>
 </header>
 
 <main>
-<section class="hero" id="inicio">
-  <img src="img/living.jpg" alt="Living de Suite Soho con sofá, mesa para cuatro y ventanal al balcón con árboles" data-i18n-alt="alt_hero" fetchpriority="high">
-  <div class="hero-in">
-    <p class="italic kicker" data-i18n="hero_kicker">Palermo, Buenos Aires</p>
-    <h1 data-i18n="hero_title">Un refugio para dos en Palermo</h1>
-    <p class="sub" data-i18n="hero_sub">Balcón a los árboles, cochera incluida y pileta de verano. Calificado 9,9 por 101 huéspedes en Booking.</p>
+<section class="hero teal" id="inicio">
+  <div class="hero-text">
+    <h1 data-i18n="hero_title">Alquilamos un departamento para dos en Palermo</h1>
+    <p data-i18n="hero_sub">50 m² en Buenos Aires, con balcón, cochera incluida y pileta en verano.</p>
+    <p class="price"><span data-i18n="p_from">Desde</span> <b>USD 95</b> <span data-i18n="p_night">la noche, más impuestos</span></p>
+    <a class="btn" id="wa-cta" href="https://wa.me/5491126067465?text=Hola%20Natalia%2C%20quiero%20consultar%20disponibilidad%20en%20Suite%20Soho." target="_blank" rel="noopener" data-i18n="cta">Preguntá por tus fechas en WhatsApp</a>
+    <p class="small" data-i18n="cta_note">Se abre un chat con Natalia, la anfitriona. Responde en menos de una hora.</p>
   </div>
-  <form class="ask" id="ask" novalidate>
-    <label><span data-i18n="f_in">Llegada</span><input type="date" id="f-in" required></label>
-    <label><span data-i18n="f_out">Salida</span><input type="date" id="f-out" required></label>
-    <label><span data-i18n="f_guests">Huéspedes</span>
-      <select id="f-guests">
-        <option value="2" data-i18n="g2">2 huéspedes</option>
-        <option value="1" data-i18n="g1">1 huésped</option>
-      </select>
-    </label>
-    <button class="btn btn-gold" type="submit" data-i18n="f_btn">Consultar por WhatsApp</button>
-  </form>
-  <p class="ask-msg" id="ask-msg" role="status" aria-live="polite"></p>
+  <div class="hero-photo"><img src="img/dormitorio.jpg" alt="Dormitorio con cama queen y ventanal al balcón" data-i18n-alt="alt_dorm" fetchpriority="high"></div>
 </section>
 
-<section class="wrap band" aria-label="Calificaciones">
-  <div class="stats">
-    <div><p class="n">9,9</p><p data-i18n-html="st_booking">Excepcional en Booking<br>101 comentarios</p></div>
-    <div><p class="n">5,0</p><p data-i18n-html="st_airbnb">Favorito entre huéspedes<br>en Airbnb, 16 reseñas</p></div>
-    <div><p class="n">13</p><p data-i18n-html="st_paises">países de origen<br>de los huéspedes</p></div>
+<section class="sec" id="depto">
+  <h2 data-i18n="d_title">Cama queen, cocina completa y un balcón con vista a los árboles</h2>
+  <div class="photos">
+    <button type="button" data-open="2"><img src="img/balcon.jpg" alt="Balcón con sillones, mesa redonda y plantas frente a los árboles" data-i18n-alt="alt_balcon" loading="lazy"></button>
+    <div class="right">
+      <button type="button" data-open="0"><img src="img/living.jpg" alt="Living con sofá, mesa y ventanal al balcón" data-i18n-alt="alt_living" loading="lazy"></button>
+      <div class="low">
+        <button type="button" data-open="3"><img src="img/cocina.jpg" alt="Cocina con barra y vista a la ciudad" data-i18n-alt="alt_cocina" loading="lazy"></button>
+        <button type="button" class="all" data-open="0" data-i18n="g_btn">Ver las 9 fotos</button>
+      </div>
+    </div>
   </div>
-</section>
-
-<section class="alt" id="depto">
-  <div class="wrap band">
-    <div class="intro">
-      <h2 data-i18n="d_title">Todo lo necesario, en 50 m² pensado para dos</h2>
-      <p class="muted" data-i18n="d_text">Un espacio diseñado con cuidado, que combina confort moderno con la calidez de un hogar: dormitorio con cama queen y placard amplio, living con sofá cama, cocina completa, baño completo y toilette, y un balcón con sillones y mesa.</p>
-    </div>
-    <dl class="specs">
-      <div><dt data-i18n="s1t">Superficie</dt><dd>50 m²</dd></div>
-      <div><dt data-i18n="s2t">Huéspedes</dt><dd data-i18n="s2v">Hasta 2</dd></div>
-      <div><dt data-i18n="s3t">Dormitorio</dt><dd data-i18n="s3v">Cama queen</dd></div>
-      <div><dt data-i18n="s4t">Living</dt><dd data-i18n="s4v">Sofá cama</dd></div>
-      <div><dt data-i18n="s5t">Baños</dt><dd data-i18n="s5v">Completo y toilette</dd></div>
-      <div><dt data-i18n="s6t">Cochera</dt><dd data-i18n="s6v">1 plaza incluida</dd></div>
-    </dl>
-    <div class="head" id="galeria">
-      <h2 data-i18n="g_title">Galería</h2>
-      <button type="button" class="btn btn-goldline" data-open="0" data-i18n="g_btn">Ver todas las fotos en pantalla completa</button>
-    </div>
-    <div class="mosaic">
-      <button type="button" class="tall" data-open="1"><img src="img/dormitorio.jpg" alt="Dormitorio con cama queen y ventanal al balcón" data-i18n-alt="alt_dorm" loading="lazy"><span class="cap" data-i18n="c_dorm">Dormitorio</span></button>
-      <button type="button" class="tall2" data-open="2"><img src="img/balcon.jpg" alt="Balcón con sillones, mesa redonda y plantas frente a los árboles" data-i18n-alt="alt_balcon" loading="lazy"><span class="cap" data-i18n="c_balcon">Balcón</span></button>
-      <button type="button" data-open="3"><img src="img/cocina.jpg" alt="Cocina con barra y vista a la ciudad" data-i18n-alt="alt_cocina" loading="lazy"><span class="cap" data-i18n="c_cocina">Cocina</span></button>
-      <button type="button" data-open="6"><img src="img/pileta-noche.jpg" alt="Pileta del edificio al atardecer" data-i18n-alt="alt_pnoche" loading="lazy"><span class="cap" data-i18n="c_pileta">Pileta</span></button>
-    </div>
+  <div class="incl">
+    <h3 data-i18n="i_title">Incluye</h3>
+    <ul>
+      <li data-i18n="i1">Aire acondicionado y losa radiante</li>
+      <li data-i18n="i2">WiFi de 300 Mbps y Smart TV</li>
+      <li data-i18n="i3">Baño completo y toilette</li>
+      <li data-i18n="i9">Horno, anafe, microondas y cafetera</li>
+      <li data-i18n="i4">Lava-secarropas</li>
+      <li data-i18n="i5">Sábanas, toallas y secador de pelo</li>
+      <li data-i18n="i10">Sofá cama en el living</li>
+      <li data-i18n="i6">Zona de trabajo y caja fuerte</li>
+      <li data-i18n="i7">Cochera para un auto</li>
+      <li data-i18n="i8">Ingreso autónomo con teclado</li>
+    </ul>
   </div>
 </section>
 
-<section class="wrap band">
-  <h2 style="margin-bottom:32px" data-i18n="i_title">Qué incluye</h2>
-  <div class="cols3">
-    <div><h3 data-i18n="i1">Confort</h3>
-      <ul class="list">
-        <li data-i18n="i1a">Aire acondicionado en todos los ambientes</li>
-        <li data-i18n="i1b">Calefacción por losa radiante</li>
-        <li data-i18n="i1c">Smart TV</li>
-        <li data-i18n="i1d">WiFi de alta velocidad, más de 300 Mbps</li>
-        <li data-i18n="i1e">Zona de trabajo</li>
-        <li data-i18n="i1f">Caja fuerte</li>
-      </ul></div>
-    <div><h3 data-i18n="i2">Cocina y lavado</h3>
-      <ul class="list">
-        <li data-i18n="i2a">Horno y anafe eléctrico</li>
-        <li data-i18n="i2b">Microondas y heladera</li>
-        <li data-i18n="i2c">Cafetera, pava eléctrica y tostadora</li>
-        <li data-i18n="i2d">Vajilla y utensilios de cocina</li>
-        <li data-i18n="i2e">Lava-secarropas propio</li>
-      </ul></div>
-    <div><h3 data-i18n="i3">Para tu estadía</h3>
-      <ul class="list">
-        <li data-i18n="i3a">Ropa de cama y juego completo de toallas</li>
-        <li data-i18n="i3b">Secador de pelo</li>
-        <li data-i18n="i3c">Productos de aseo de cortesía</li>
-        <li data-i18n="i3d">Ingreso autónomo con cerradura con teclado</li>
-      </ul></div>
-  </div>
-</section>
-
-<section class="alt" id="edificio">
-  <div class="wrap band split">
-    <div>
-      <h2 style="margin-bottom:16px" data-i18n="e_title">Un edificio con pileta, jardín y seguridad</h2>
-      <p class="muted" style="margin-bottom:16px" data-i18n="e_text">Además del departamento, tenés acceso a los espacios comunes del edificio.</p>
-      <ul class="list">
-        <li data-i18n="e1">Pileta al aire libre, solo en temporada de verano</li>
-        <li data-i18n="e2">Jardín con juegos para chicos</li>
-        <li data-i18n="e3">Sala de lavado y secado</li>
-        <li data-i18n="e4">Ascensores</li>
-        <li data-i18n="e5">Cochera con una plaza incluida</li>
-        <li data-i18n="e6">Seguridad las 24 horas</li>
-      </ul>
-    </div>
-    <div class="pics2">
-      <img class="wide" src="img/pileta.jpg" alt="Pileta del edificio con deck de madera" data-i18n-alt="alt_pileta" loading="lazy">
-      <img src="img/jardin.jpg" alt="Jardín con césped y juego de madera para chicos" data-i18n-alt="alt_jardin" loading="lazy">
-      <img src="img/edificio.jpg" alt="Frente del edificio con ingreso vidriado" data-i18n-alt="alt_edif" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section class="wrap band split" id="ubicacion">
+<section class="pool" id="edificio">
+  <img src="img/pileta.jpg" alt="Pileta del edificio con deck de madera" data-i18n-alt="alt_pileta" loading="lazy">
   <div>
-    <h2 style="margin-bottom:16px" data-i18n="u_title">Palermo, a pie</h2>
-    <p class="muted" style="margin-bottom:20px" data-i18n="u_text">Parrillas tradicionales y restaurantes de autor, bares, cervecerías, boutiques de diseñadores locales, ferias y espacios culturales. Y cuando quieras verde, los parques de Palermo quedan cerca.</p>
+    <h2 data-i18n="e_title">Pileta en el edificio</h2>
+    <p data-i18n="e_text">Abre en verano. Todo el año hay jardín con juegos y seguridad las 24 horas.</p>
+  </div>
+</section>
+
+<section class="sec place" id="ubicacion">
+  <div>
+    <h2 data-i18n="u_title">A 15 minutos a pie de Plaza Serrano</h2>
     <dl class="dist">
-      <div><dt>Plaza Serrano</dt><dd data-i18n="u1">15 min a pie</dd></div>
-      <div><dt data-i18n="u2t">Subte línea B, estación Medrano</dt><dd>1 km</dd></div>
-      <div><dt data-i18n="u3t">Jardín Botánico</dt><dd>1,3 km</dd></div>
-      <div><dt data-i18n="u4t">Jardín Japonés</dt><dd>2,3 km</dd></div>
-      <div><dt data-i18n="u5t">Bosques de Palermo y El Rosedal</dt><dd>2,6 km</dd></div>
-      <div><dt data-i18n="u6t">Aeroparque Jorge Newbery</dt><dd>4 km</dd></div>
+      <div><dt data-i18n="u1t">Subte B, estación Medrano</dt><dd>1 km</dd></div>
+      <div><dt data-i18n="u2t">Jardín Botánico</dt><dd data-km="1,3">1,3 km</dd></div>
+      <div><dt data-i18n="u3t">Bosques de Palermo</dt><dd data-km="2,6">2,6 km</dd></div>
+      <div><dt data-i18n="u4t">Aeroparque</dt><dd>4 km</dd></div>
     </dl>
-    <p style="margin-top:20px;font-weight:600">Honduras 4154, Palermo, CABA</p>
+    <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Honduras+4154,+Palermo,+Buenos+Aires" data-i18n="u_dir">Cómo llegar a Honduras 4154</a></p>
   </div>
-  <div style="display:flex;flex-direction:column;gap:14px">
-    <div class="map"><iframe src="https://maps.google.com/maps?q=Honduras%204154%2C%20Palermo%2C%20Buenos%20Aires&amp;z=16&amp;hl=es&amp;output=embed" title="Mapa de Google con la ubicación de Suite Soho" data-i18n-title="map_title" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-    <div class="btns">
-      <a class="btn btn-goldline" href="https://www.google.com/maps/search/?api=1&amp;query=Honduras+4154,+Palermo,+Buenos+Aires" data-i18n="u_maps">Abrir en Google Maps</a>
-      <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Honduras+4154,+Palermo,+Buenos+Aires" data-i18n="u_dir">Cómo llegar</a>
-    </div>
-  </div>
+  <iframe class="map" src="https://maps.google.com/maps?q=Honduras%204154%2C%20Palermo%2C%20Buenos%20Aires&amp;z=16&amp;hl=es&amp;output=embed" title="Mapa de Google con la ubicación de Suite Soho" data-i18n-title="map_title" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 </section>
 
-<section class="alt" id="resenas">
-  <div class="wrap band">
-    <h2 style="text-align:center;margin-bottom:40px" data-i18n="r_title">Lo que cuentan los huéspedes</h2>
-    <div class="feature">
-      <p class="q" lang="en">“…It’s the best-outfitted apartment I have stayed in! Also the host is amazing, so informative and responsive to any request she is brilliant.”</p>
-      <p class="muted">John, <span data-i18n="pa_uk">Reino Unido</span>. Booking</p>
-    </div>
-    <div class="revs">
-      <blockquote><p>“…El apartamento es precioso, nuevo, limpisimo, muy bien decorado y muy cómodo. No le falta ni un detalle. Tiene vigilancia las 24 horas en consergeria, o sea que además te sientes muy seguro…”</p><footer><strong>Eva</strong><span data-i18n="pa_es">España</span>. Booking</footer></blockquote>
-      <blockquote><p lang="en">“Natalia is a superb host. She is responsive before and during our stay whenever we reached out. Her property is tastefully well kept and we were very comfortable. Highly recommended.”</p><footer><strong>Wisnu</strong><span data-i18n="pa_sg">Singapur</span>. Booking</footer></blockquote>
-      <blockquote><p lang="pt">“O apartamento é perfeito, oferece tudo que precisávamos. Localização excelente, comunicação com a proprietária é rápida e gentil. Instalações limpas, novas, com certeza retornaremos, se tornou nosso local para hospedar em todas as viagens a Buenos Aires.”</p><footer><strong>Viviane</strong><span data-i18n="pa_br">Brasil</span>. Booking</footer></blockquote>
-      <blockquote><p lang="fr">“L’appartement est magnifique, d’une propreté impeccable. Situé dans un très joli quartier avec absolument tout à proximité et en même temps très paisible. Natalia a été très arrangeante et toujours là pour répondre à nos questions. Merci”</p><footer><strong>Martine</strong><span data-i18n="pa_ch">Suiza</span>. Booking</footer></blockquote>
-      <blockquote><p>“El mejor dpto de alquiler temporario que fui por lejos. Lleno de detalles y elementos que hicieron mi estadía inmejorable. La felicité a Natalia ya el primer día, nos hizo sentir realmente a gusto.”</p><footer><strong>Nicolas</strong>Argentina. Airbnb</footer></blockquote>
-      <blockquote><p>“Hermoso lugar, confortable, con todo lo necesario y más, limpísimo, súper disfrutable. Natalia una genia, amable y atenta a todo lo que podía ayudarme. Sin dudas un lugar que volveré a elegir cuando retorne a Bs. As.”</p><footer><strong>Liliana</strong>Uruguay. Booking</footer></blockquote>
-      <blockquote><p lang="en">“Very well-equipped, spacious, and with a friendly, modern décor. I really liked it…”</p><footer><strong>Labscouser</strong><span data-i18n="pa_de">Alemania</span>. Booking</footer></blockquote>
-      <blockquote><p>“Natalia, muchísimas gracias por la perfecta estadía. Nos sentimos super cómodos y tranquilos. Aparte que todo el staff del edificio son lindas personas. Esperamos regresar algún día y sin duda nos quedaremos contigo nuevamente! Gracias por todo!”</p><footer><strong>Daniel</strong>Honduras. Airbnb</footer></blockquote>
-    </div>
-    <div class="counts">
-      <span><b>117</b><span data-i18n="r_c1">estadías con reseña en Booking y Airbnb</span></span>
-      <span><b>13</b><span data-i18n="r_c2">países de origen</span></span>
-    </div>
-    <p style="text-align:center;margin-top:24px;display:flex;gap:8px 28px;justify-content:center;flex-wrap:wrap">
-      <a href="https://www.booking.com/hotel/ar/suite-soho-4150.es-ar.html" data-i18n="r_l1">Leer los 101 comentarios en Booking</a>
-      <a href="https://www.airbnb.com.ar/rooms/1461741255495449548" data-i18n="r_l2">Leer las 16 reseñas en Airbnb</a>
-    </p>
+<section class="sec teal" id="resenas" aria-label="Reseñas">
+  <blockquote>
+    <p class="quote" lang="es">“El mejor dpto de alquiler temporario que fui por lejos.”</p>
+    <p class="by">Nicolas, Argentina. Airbnb</p>
+  </blockquote>
+  <div class="more">
+    <blockquote><p lang="en">“…It’s the best-outfitted apartment I have stayed in! Also the host is amazing, so informative and responsive to any request she is brilliant.”</p><p class="by">John, <span data-i18n="pa_uk">Reino Unido</span>. Booking</p></blockquote>
+    <blockquote><p lang="pt">“O apartamento é perfeito, oferece tudo que precisávamos. Localização excelente, comunicação com a proprietária é rápida e gentil.”</p><p class="by">Viviane, <span data-i18n="pa_br">Brasil</span>. Booking</p></blockquote>
   </div>
+  <p class="scores">
+    <a href="https://www.booking.com/hotel/ar/suite-soho-4150.es-ar.html" data-i18n="r_l1">9,9 en Booking, 106 comentarios</a>
+    <a href="https://www.airbnb.com.ar/rooms/1461741255495449548" data-i18n="r_l2">5,0 en Airbnb, 18 reseñas</a>
+  </p>
 </section>
 
-<section class="wrap band" aria-labelledby="t-host">
+<section class="sec book" id="reservar">
   <div class="host">
     <img src="img/natalia.jpg" alt="Natalia, anfitriona de Suite Soho" data-i18n-alt="alt_nat" loading="lazy">
-    <div style="display:flex;flex-direction:column;gap:18px">
-      <h2 id="t-host" data-i18n="h_title">Hola, soy Natalia</h2>
-      <div class="host-text">
-        <p data-i18n="h1">Me encanta recibir huéspedes y darles la bienvenida a mis departamentos en Palermo, Buenos Aires.</p>
-        <p data-i18n="h2">Con mucha dedicación y pasión por la hospitalidad, preparo cada espacio pensando en los detalles, para que disfrutes de una estadía cómoda, agradable y te sientas como en casa.</p>
-        <p data-i18n="h3">Mi objetivo es que tu experiencia en Buenos Aires sea inolvidable, brindándote un lugar acogedor donde descansar, disfrutar y vivir la ciudad.</p>
-        <p class="italic" style="font-size:1.25em;color:var(--gold2)" data-i18n="h4">Será un placer recibirte y acompañarte durante tu estadía.</p>
-      </div>
-      <div class="facts">
-        <span data-i18n="hf1">Puntuación de anfitriona 9,9 en Booking</span>
-        <span data-i18n="hf2">Superanfitriona en Airbnb</span>
-        <span data-i18n="hf3">Responde en menos de una hora</span>
-        <span data-i18n="hf4">Habla español e inglés</span>
-      </div>
-    </div>
+    <h2 data-i18n="b_title">Reservá directo con Natalia</h2>
+    <p data-i18n="b_text">Me encanta recibir huéspedes. Preparo cada espacio pensando en los detalles, para que te sientas como en casa.</p>
+    <p class="price"><span data-i18n="p_from">Desde</span> <b>USD 95</b> <span data-i18n="p_night">la noche, más impuestos</span></p>
   </div>
-</section>
-
-<section class="alt" id="reservar">
-  <div class="wrap band">
-    <div class="cta">
-      <div style="display:flex;flex-direction:column;gap:16px">
-        <h2 data-i18n="b_title">Reservá directo con Natalia</h2>
-        <p class="muted" style="max-width:48ch" data-i18n="b_text">Escribinos por WhatsApp con tus fechas y te respondemos en menos de una hora. También podés reservar en Booking o Airbnb.</p>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:14px">
-        <div class="btns">
-          <a class="btn btn-gold" id="wa-cta" href="https://wa.me/5491126067465?text=Hola%20Natalia%2C%20quiero%20consultar%20disponibilidad%20en%20Suite%20Soho." data-i18n="b_wa">Escribir por WhatsApp</a>
-          <a class="btn btn-line" href="https://www.booking.com/hotel/ar/suite-soho-4150.es-ar.html">Booking</a>
-          <a class="btn btn-line" href="https://www.airbnb.com.ar/rooms/1461741255495449548">Airbnb</a>
-        </div>
-        <p class="muted" style="font-size:15px">WhatsApp <span style="white-space:nowrap">+54 9 11 2606-7465</span> · <a href="mailto:avsantafe1179@gmail.com">avsantafe1179@gmail.com</a></p>
-      </div>
-    </div>
-    <div class="rules">
-      <div><h3 data-i18n="rl1">Llegada</h3><p class="muted" data-i18n="rl1t">Check-in de 13 a 23 h, con ingreso autónomo por cerradura con teclado. Avisanos con anticipación tu horario de llegada.</p></div>
-      <div><h3 data-i18n="rl2">Salida</h3><p class="muted" data-i18n="rl2t">Check-out hasta las 10 h.</p></div>
-      <div><h3 data-i18n="rl3">Normas de la casa</h3><p class="muted" data-i18n="rl3t">Uso exclusivo para 2 personas. No se permite fumar, ni mascotas, ni fiestas o eventos.</p></div>
-    </div>
+  <div>
+    <form class="ask" id="ask" novalidate>
+      <label><span data-i18n="f_in">Llegada</span><input type="date" id="f-in"></label>
+      <label><span data-i18n="f_out">Salida</span><input type="date" id="f-out"></label>
+      <label class="wide"><span data-i18n="f_guests">Huéspedes</span>
+        <select id="f-guests"><option value="2">2</option><option value="1">1</option></select>
+      </label>
+      <p class="err" id="ask-msg" role="status" aria-live="polite"></p>
+      <button class="btn" type="submit" data-i18n="cta">Preguntá por tus fechas en WhatsApp</button>
+    </form>
+    <p class="rules small" data-i18n="rules">Llegada de 13 a 23 h, salida hasta las 10 h. Máximo 2 personas. Sin mascotas, fiestas ni cigarrillo.</p>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <div>
-      <img src="img/logo-claro.png" alt="Suite Soho">
-      <p>Honduras 4154, Palermo, <span data-i18n="ft_city">Ciudad de Buenos Aires</span></p>
-      <p>WhatsApp <span style="white-space:nowrap">+54 9 11 2606-7465</span> · avsantafe1179@gmail.com</p>
-      <p data-i18n="ft_reg">Registro de alquiler temporario RL-2026-39169082-GCABA-DGDTU</p>
-    </div>
-    <div style="display:flex;gap:4px 24px;flex-wrap:wrap;align-items:flex-start">
-      <a href="https://www.booking.com/hotel/ar/suite-soho-4150.es-ar.html" style="color:var(--text)">Booking</a>
-      <a href="https://www.airbnb.com.ar/rooms/1461741255495449548" style="color:var(--text)">Airbnb</a>
-      <a href="#inicio" style="color:var(--text)" data-i18n="ft_top">Volver arriba</a>
-    </div>
+  <div>
+    <span>Suite Soho, Honduras 4154, Palermo, Buenos Aires</span>
+    <span data-i18n="ft_reg">Registro de alquiler temporario RL-2026-39169082-GCABA-DGDTU</span>
+  </div>
+  <div>
+    <span>+54 9 11 2606-7465</span>
+    <a href="mailto:avsantafe1179@gmail.com">avsantafe1179@gmail.com</a>
+    <a href="https://www.booking.com/hotel/ar/suite-soho-4150.es-ar.html">Booking</a>
+    <a href="https://www.airbnb.com.ar/rooms/1461741255495449548">Airbnb</a>
   </div>
 </footer>
-
-<a class="wa" id="wa-float" href="https://wa.me/5491126067465?text=Hola%20Natalia%2C%20quiero%20consultar%20disponibilidad%20en%20Suite%20Soho." aria-label="WhatsApp">
-  <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>
-  <span>WhatsApp</span>
-</a>
 
 <dialog class="lb" id="lb" aria-label="Galería de fotos">
   <div class="lb-in">
@@ -474,70 +321,57 @@ const PHOTOS = [
 
 const T = {
  en: {
-  nav_depto:'The apartment', nav_galeria:'Gallery', nav_ubicacion:'Location', nav_resenas:'Reviews',
-  hero_kicker:'Palermo, Buenos Aires', hero_title:'A retreat for two in Palermo',
-  hero_sub:'Balcony facing the trees, free parking and a summer pool. Rated 9.9 by 101 guests on Booking.',
-  f_in:'Check-in', f_out:'Check-out', f_guests:'Guests', g1:'1 guest', g2:'2 guests', f_btn:'Ask on WhatsApp',
-  st_booking:'Exceptional on Booking<br>101 reviews', st_airbnb:'Guest favorite<br>on Airbnb, 16 reviews', st_paises:'countries our<br>guests come from',
-  d_title:'Everything you need, in 50 m² designed for two',
-  d_text:'A carefully designed space that blends modern comfort with the warmth of a home: bedroom with a queen bed and a large closet, living room with a sofa bed, full kitchen, full bathroom plus guest toilet, and a balcony with armchairs and a table.',
-  s1t:'Size', s2t:'Guests', s2v:'Up to 2', s3t:'Bedroom', s3v:'Queen bed', s4t:'Living room', s4v:'Sofa bed', s5t:'Bathrooms', s5v:'Full + guest toilet', s6t:'Parking', s6v:'1 space included',
-  g_title:'Gallery', g_btn:'See all photos full screen', c_dorm:'Bedroom', c_balcon:'Balcony', c_cocina:'Kitchen', c_pileta:'Pool',
-  i_title:'What’s included', i1:'Comfort', i1a:'Air conditioning in every room', i1b:'Underfloor heating', i1c:'Smart TV', i1d:'High-speed WiFi, over 300 Mbps', i1e:'Workspace', i1f:'Safe',
-  i2:'Kitchen and laundry', i2a:'Oven and electric stove', i2b:'Microwave and fridge', i2c:'Coffee maker, electric kettle and toaster', i2d:'Dishes and cooking utensils', i2e:'Private washer-dryer',
-  i3:'For your stay', i3a:'Bed linen and full set of towels', i3b:'Hair dryer', i3c:'Complimentary toiletries', i3d:'Self check-in with keypad lock',
-  e_title:'A building with pool, garden and security', e_text:'Besides the apartment, you can use the building’s shared spaces.',
-  e1:'Outdoor pool, summer season only', e2:'Garden with kids’ playground', e3:'Laundry room', e4:'Elevators', e5:'Parking with one space included', e6:'24-hour security',
-  u_title:'Palermo on foot', u_text:'Classic steakhouses and chef-driven restaurants, bars, craft breweries, local designer boutiques, fairs and cultural venues. And when you want some green, the Palermo parks are close by.',
-  u1:'15 min walk', u2t:'Subway line B, Medrano station', u3t:'Botanical Garden', u4t:'Japanese Garden', u5t:'Palermo Woods and Rose Garden', u6t:'Jorge Newbery Airport (AEP)',
-  u_maps:'Open in Google Maps', u_dir:'Get directions', map_title:'Google map showing Suite Soho’s location',
-  r_title:'What our guests say', r_c1:'stays reviewed on Booking and Airbnb', r_c2:'countries of origin', r_l1:'Read all 101 reviews on Booking', r_l2:'Read all 16 reviews on Airbnb',
-  pa_uk:'United Kingdom', pa_es:'Spain', pa_sg:'Singapore', pa_br:'Brazil', pa_ch:'Switzerland', pa_de:'Germany',
-  h_title:'Hi, I’m Natalia', h1:'I love hosting guests and welcoming them to my apartments in Palermo, Buenos Aires.',
-  h2:'With dedication and a passion for hospitality, I prepare every space with attention to detail, so you can enjoy a comfortable, pleasant stay and feel at home.',
-  h3:'My goal is to make your time in Buenos Aires unforgettable, with a cozy place to rest, relax and live the city.',
-  h4:'It will be a pleasure to welcome you and be there for you during your stay.',
-  hf1:'Host score 9.9 on Booking', hf2:'Superhost on Airbnb', hf3:'Replies within an hour', hf4:'Speaks Spanish and English',
-  b_title:'Book directly with Natalia', b_text:'Message us on WhatsApp with your dates and we’ll reply within an hour. You can also book on Booking or Airbnb.', b_wa:'Message on WhatsApp',
-  rl1:'Arrival', rl1t:'Check-in from 1 pm to 11 pm, self check-in with a keypad lock. Please let us know your arrival time in advance.', rl2:'Departure', rl2t:'Check-out by 10 am.', rl3:'House rules', rl3t:'For 2 guests only. No smoking, no pets, no parties or events.',
-  ft_city:'Buenos Aires City', ft_reg:'Short-term rental registration RL-2026-39169082-GCABA-DGDTU', ft_top:'Back to top',
-  alt_hero:'Suite Soho living room with sofa, table for four and a window to the tree-lined balcony', alt_dorm:'Bedroom with queen bed and window to the balcony', alt_balcon:'Balcony with armchairs, round table and plants facing the trees', alt_cocina:'Kitchen with counter and city views', alt_pnoche:'Building pool at dusk', alt_pileta:'Building pool with wooden deck', alt_jardin:'Garden with lawn and wooden playground', alt_edif:'Building entrance with glass lobby', alt_nat:'Natalia, Suite Soho host',
-  msg_dates:'Choose your check-in and check-out dates.', msg_order:'Check-out must be after check-in.',
+  nav_depto:'The apartment', nav_ubicacion:'Location', nav_resenas:'Reviews',
+  hero_title:'We rent out an apartment for two in Palermo',
+  hero_sub:'50 m² in Buenos Aires, with a balcony, free parking and a summer pool.',
+  p_from:'From', p_night:'a night, plus tax',
+  cta:'Ask about your dates on WhatsApp', cta_note:'Opens a chat with Natalia, your host. She replies within an hour.',
+  d_title:'A queen bed, a full kitchen and a balcony facing the trees', g_btn:'See all 9 photos',
+  i_title:'Included', i1:'Air conditioning and underfloor heating', i2:'300 Mbps WiFi and Smart TV', i3:'Full bathroom and guest toilet', i4:'Washer-dryer', i5:'Bed linen, towels and hair dryer', i6:'Workspace and safe', i7:'Parking for one car', i8:'Self check-in with keypad', i9:'Oven, stove, microwave and coffee maker', i10:'Sofa bed in the living room',
+  e_title:'A pool in the building', e_text:'Open in summer. The garden, playground and 24-hour security are there all year.',
+  u_title:'15 minutes’ walk from Plaza Serrano', u1t:'Subway line B, Medrano station', u2t:'Botanical Garden', u3t:'Palermo Woods', u4t:'Aeroparque airport (AEP)',
+  u_dir:'Get directions to Honduras 4154', map_title:'Google map showing Suite Soho’s location',
+  pa_uk:'United Kingdom', pa_br:'Brazil', r_l1:'9.9 on Booking, 106 reviews', r_l2:'5.0 on Airbnb, 18 reviews',
+  b_title:'Book directly with Natalia', b_text:'I love hosting guests. I prepare every space with attention to detail, so you feel at home.', f_in:'Check-in', f_out:'Check-out', f_guests:'Guests',
+  rules:'Check-in 1 pm to 11 pm, check-out by 10 am. 2 people maximum. No pets, parties or smoking.',
+  ft_reg:'Short-term rental registration RL-2026-39169082-GCABA-DGDTU',
+  alt_dorm:'Bedroom with queen bed and window to the balcony', alt_living:'Living room with sofa, table and window to the balcony', alt_balcon:'Balcony with armchairs, round table and plants facing the trees', alt_cocina:'Kitchen with counter and city views', alt_pileta:'Building pool with wooden deck', alt_nat:'Natalia, Suite Soho host',
+  msg_dates:'Choose both dates, or leave both empty.', msg_order:'Check-out must be after check-in.',
   wa_default:'Hi Natalia, I’d like to check availability at Suite Soho.',
   wa_ask:(a,b,n)=>`Hi Natalia, I’d like to check availability at Suite Soho from ${a} to ${b} for ${n} ${n==1?'guest':'guests'}.`,
-  title:'Suite Soho – Short-term apartment in Palermo, Buenos Aires', lb_close:'Close', lb_prev:'Previous photo', lb_next:'Next photo', lb_label:'Photo gallery'
+  title:'Suite Soho – Short-term apartment in Palermo, Buenos Aires', lb_close:'Close', lb_prev:'Previous photo', lb_next:'Next photo', lb_label:'Photo gallery', of:'of'
  },
  es: {
-  msg_dates:'Elegí la fecha de llegada y la de salida.', msg_order:'La salida tiene que ser posterior a la llegada.',
+  msg_dates:'Elegí las dos fechas, o dejá las dos vacías.', msg_order:'La salida tiene que ser posterior a la llegada.',
   wa_default:'Hola Natalia, quiero consultar disponibilidad en Suite Soho.',
   wa_ask:(a,b,n)=>`Hola Natalia, quiero consultar disponibilidad en Suite Soho del ${a} al ${b} para ${n} ${n==1?'huésped':'huéspedes'}.`,
-  title:'Suite Soho – Departamento temporario en Palermo, Buenos Aires', lb_close:'Cerrar', lb_prev:'Foto anterior', lb_next:'Foto siguiente', lb_label:'Galería de fotos'
+  title:'Suite Soho – Departamento temporario en Palermo, Buenos Aires', lb_close:'Cerrar', lb_prev:'Foto anterior', lb_next:'Foto siguiente', lb_label:'Galería de fotos', of:'de'
  }
 };
 
 // Guarda los textos originales en castellano para poder volver
 const ES = {};
 document.querySelectorAll('[data-i18n]').forEach(el => ES['t:' + el.dataset.i18n] = el.textContent);
-document.querySelectorAll('[data-i18n-html]').forEach(el => ES['h:' + el.dataset.i18nHtml] = el.innerHTML);
 document.querySelectorAll('[data-i18n-alt]').forEach(el => ES['a:' + el.dataset.i18nAlt] = el.alt);
 document.querySelectorAll('[data-i18n-title]').forEach(el => ES['ti:' + el.dataset.i18nTitle] = el.title);
 
 let lang = 'es';
-const t = k => (T[lang] && T[lang][k]) || T.es[k];
+const t = k => T[lang][k];
+const waUrl = text => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(text);
+const langBtn = document.getElementById('lang');
 
 function setLang(l) {
   lang = l === 'en' ? 'en' : 'es';
   const en = lang === 'en';
   document.documentElement.lang = lang;
   document.title = t('title');
-  document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.dataset.i18n; el.textContent = en && T.en[k] ? T.en[k] : ES['t:' + k]; });
-  document.querySelectorAll('[data-i18n-html]').forEach(el => { const k = el.dataset.i18nHtml; el.innerHTML = en && T.en[k] ? T.en[k] : ES['h:' + k]; });
-  document.querySelectorAll('[data-i18n-alt]').forEach(el => { const k = el.dataset.i18nAlt; el.alt = en && T.en[k] ? T.en[k] : ES['a:' + k]; });
-  document.querySelectorAll('[data-i18n-title]').forEach(el => { const k = el.dataset.i18nTitle; el.title = en && T.en[k] ? T.en[k] : ES['ti:' + k]; });
-  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
-  const def = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t('wa_default'));
-  document.getElementById('wa-cta').href = def;
-  document.getElementById('wa-float').href = def;
+  document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.dataset.i18n; el.textContent = en ? T.en[k] : ES['t:' + k]; });
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => { const k = el.dataset.i18nAlt; el.alt = en ? T.en[k] : ES['a:' + k]; });
+  document.querySelectorAll('[data-i18n-title]').forEach(el => { const k = el.dataset.i18nTitle; el.title = en ? T.en[k] : ES['ti:' + k]; });
+  document.querySelectorAll('[data-km]').forEach(el => { el.textContent = (en ? el.dataset.km.replace(',', '.') : el.dataset.km) + ' km'; });
+  langBtn.textContent = en ? 'Español' : 'English';
+  langBtn.lang = en ? 'es' : 'en';
+  document.getElementById('wa-cta').href = waUrl(t('wa_default'));
   lbClose.setAttribute('aria-label', t('lb_close')); lbPrev.setAttribute('aria-label', t('lb_prev')); lbNext.setAttribute('aria-label', t('lb_next'));
   lb.setAttribute('aria-label', t('lb_label'));
   document.getElementById('ask-msg').textContent = '';
@@ -552,7 +386,7 @@ function show(i) {
   cur = (i + PHOTOS.length) % PHOTOS.length;
   const p = PHOTOS[cur];
   lbImg.src = p.src; lbImg.alt = p[lang];
-  lbCap.textContent = p[lang] + '  ·  ' + (cur + 1) + ' / ' + PHOTOS.length;
+  lbCap.textContent = p[lang] + ' (' + (cur + 1) + ' ' + t('of') + ' ' + PHOTOS.length + ')';
 }
 document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => {
   show(Number(b.dataset.open));
@@ -580,15 +414,15 @@ fIn.addEventListener('change', () => {
 const fmt = v => { const [y, m, d] = v.split('-'); return d + '/' + m + '/' + y; };
 document.getElementById('ask').addEventListener('submit', e => {
   e.preventDefault();
-  if (!fIn.value || !fOut.value) { msg.textContent = t('msg_dates'); return; }
-  if (fOut.value <= fIn.value) { msg.textContent = t('msg_order'); return; }
+  if (!fIn.value !== !fOut.value) { msg.textContent = t('msg_dates'); return; }
+  if (fIn.value && fOut.value <= fIn.value) { msg.textContent = t('msg_order'); return; }
   msg.textContent = '';
   const n = Number(document.getElementById('f-guests').value);
-  const url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t('wa_ask')(fmt(fIn.value), fmt(fOut.value), n));
+  const url = waUrl(fIn.value ? t('wa_ask')(fmt(fIn.value), fmt(fOut.value), n) : t('wa_default'));
   const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove();
 });
 
-document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+langBtn.addEventListener('click', () => setLang(lang === 'en' ? 'es' : 'en'));
 let start = 'es';
 try { start = localStorage.getItem('ss-lang') || ((navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en'); } catch (e) {}
 if (start === 'en') setLang('en');

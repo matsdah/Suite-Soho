@@ -29,15 +29,16 @@ Con eso, cada cambio que se sube a `main` se publica solo en uno o dos minutos. 
 ## Cómo hacer cambios
 
 - **Textos:** editar `index.html`. Cada sección tiene su `id`: `inicio`, `depto`, `edificio`, `ubicacion`, `resenas`, `reservar`.
+- **Precio:** buscar `USD 95` en `index.html` y cambiarlo en todos los lugares donde aparece (portada, reserva y metadatos).
 - **Fotos:** reemplazar el archivo en `img/` manteniendo el nombre, o agregar uno nuevo y cambiar el `src` en `index.html`.
-- **Colores de marca:** dorado `#CDA047` (botones), dorado claro `#DFB051` (texto sobre fondo oscuro), bronce `#7A5A14` (enlaces sobre fondo claro), gris `#3A3F3D` (fondos oscuros).
-- **Tipografías:** Cinzel para títulos y Sofia Sans para el texto, desde Google Fonts.
+- **Colores de marca:** turquesa `#00535F` (fondos), turquesa hondo `#003A43` (pie y galería), agua `#D5F0F2` (fondo claro) y dorado `#F5B82E`, reservado para el botón principal.
+- **Tipografías:** Sansita para títulos y Archivo para el texto, desde Google Fonts. Sin itálicas.
 
 ## Mantenimiento
 
 - Textos en inglés: están en el objeto `T.en` del script al final de `index.html`. Cada texto traducible lleva un atributo `data-i18n` con su clave; si cambiás un texto en castellano, actualizá también su versión en inglés.
 - Fotos de la galería en pantalla completa: lista `PHOTOS` del mismo script.
-- Las cifras de reseñas (9,9 con 101 comentarios en Booking, 5,0 con 16 reseñas en Airbnb, 117 estadías con reseña, 13 países) son del 20/11/2026 y conviene actualizarlas cada tanto.
+- Las cifras de reseñas (9,9 con 106 comentarios en Booking, 5,0 con 18 reseñas en Airbnb) y el precio (USD 95 la noche más impuestos, en Booking) son del 28/12/2026 y conviene actualizarlos cada tanto, también en `T.en`.
 - El mapa usa el formato de inserción de Google Maps que no necesita clave. Si algún día deja de mostrarse, se puede reemplazar por el iframe que da Google Maps en **Compartir → Insertar un mapa**.
 
 ## Pendientes
