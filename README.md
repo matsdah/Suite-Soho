@@ -14,17 +14,18 @@ Sitio de reservas de **Suite Soho**, un departamento de alquiler temporario en P
 index.html          Página completa (estilos dentro del mismo archivo)
 img/                Fotos, logo, íconos e imagen para compartir
 robots.txt
+wrangler.jsonc      Configuración de Cloudflare
+.assetsignore       Archivos que no se publican
 ```
 
 ## Publicación automática
 
-El repositorio está pensado para conectarse a **Cloudflare Pages** (sirve igual Netlify):
+El repositorio está conectado a **Cloudflare Workers** (Workers Builds), sin paso de compilación:
 
-- Framework preset: **None**
-- Build command: *(vacío)*
-- Build output directory: `/`
+- **`main`:** cada cambio que se sube se publica solo en suitesoho.com.
+- **Otras ramas:** cada una genera una vista previa con su propia URL, que es pública.
 
-Con eso, cada cambio que se sube a `main` se publica solo en uno o dos minutos. Cada rama distinta de `main` genera una vista previa con su propia URL.
+La configuración está en `wrangler.jsonc`; la línea `"previews": {}` es necesaria para las vistas previas. `.assetsignore` lista los archivos del repositorio que no se publican.
 
 ## Cómo hacer cambios
 
